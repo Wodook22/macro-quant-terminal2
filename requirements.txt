@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+yfinance
+matplotlib
+plotly
+requests
+python-dotenv
+google-generativeai
+anthropic
+pykrx
+pycoingecko
+beautifulsoup4

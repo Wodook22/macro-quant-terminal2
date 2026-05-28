@@ -1,0 +1,9 @@
+GitHub 웹에서 업데이트하는 방법:
+
+1. 이 ZIP을 압축 해제합니다.
+2. GitHub 저장소 Wodook22/macro-quant-terminal 로 이동합니다.
+3. Add file → Upload files 또는 기존 파일을 클릭해서 app.py 내용을 교체합니다.
+4. app.py, requirements.txt, README.md, .gitignore, .streamlit/config.toml, .streamlit/secrets.toml.example를 업로드합니다.
+5. .env 또는 .streamlit/secrets.toml은 올리지 않습니다.
+6. Commit changes를 누릅니다.
+7. Streamlit Cloud에서 Manage app → Reboot app 또는 자동 재배포를 기다립니다.
